@@ -131,6 +131,8 @@ async def setup_pgvector_hnsw():
 async def update_user_plan():
     from app.models.user import User
 
+import utils.transport
+import utils.session
     await User.all().update(current_plan="price_1Rn2npFjPe0daNEdBtVYGnAR")
 
 
